@@ -32,3 +32,4 @@ data/candidates.jsonl
 # Temporary run assets/outputs
 shortlist.csv
 *.csv
+*.jsonl
