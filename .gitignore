@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE-specific
+.vscode/
+.idea/
+
+# Local vector database
+chroma_db/
+
+# Large datasets that exceed GitHub limits (487 MB)
+data/candidates.jsonl
+[PUB] India_runs_data_and_ai_challenge/India_runs_data_and_ai_challenge/candidates.jsonl
+
+# Streamlit logs/runtime files
+.streamlit/
+
+# Temporary run assets/outputs
+shortlist.csv
+*.csv
